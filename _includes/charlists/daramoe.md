@@ -8,7 +8,7 @@
             </td>
             <td>
                 <a href="/universe/characters/daramoe/cheonhwa">
-                    <img src="/universe/assets/img/icons/xxx_icon.png" alt="천화 아이콘"><br>천화
+                    <img src="/universe/assets/img/icons/cheonhwa_icon.png" alt="천화 아이콘"><br>천화
                 </a>
             </td>
             <td>
