@@ -35,7 +35,7 @@ hate: "아메리카노"
 |:---:|:---|
 | [![무겸 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>무겸](./mugyeom) | 점장. 적당히 알고 지내던 이웃이었으나, 찻집을 차릴 때 점원으로 들어갔다. |
 | [![세찬 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>세찬](./sechan) | 동료. 구마사랑 같이 일하게 된 건 처음이라 궁금한 게 많다. |
-| [![하베 아이콘](/universe/assets/img/icons/xxx_icon.png)<br하베](./harve) | 찻집에 얹혀사는 귀신. 찻집에 오게 된 경로를 알고 보니 약간 불쌍하다. |
+| [![하베 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>하베](./harve) | 찻집에 얹혀사는 귀신. 찻집에 오게 된 경로를 알고 보니 약간 불쌍하다. |
 | [![베스터 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>베스터](./vester) | 찻집에 얹혀사는 귀신. 찻집에 오게 된 경로를 알고 보니 약간 불쌍하다. |
 | [![안다미로 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>안다미로](./andamiro) | 친구. 어릴 적부터 뒷산 연못에서 봤던 거 같은데 아직도 용이 못해서 언제 용이 되냐고 놀리면서 지낸다. |
 
