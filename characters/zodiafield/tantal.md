@@ -1,37 +1,46 @@
 ---
 layout: character
-title: -
-charname: -
-world: -
-color: "#9088ff"
+title: 탄탈
+charname: Tantal
+world: 조디아필드
+color: "#E98480"
 
-name-ko: "-"
-name-en: "-"
+name-ko: "탄탈"
+name-en: "Tantal"
 affiliation: "-"
-residence: "-"
-kind: "-"
-gender: "-"
-age: "-"
-like: "-"
-hate: "-"
+residence: "네오베가 외곽"
+kind: "인간"
+gender: "남"
+age: "28"
+like: "추리 소설, 소프트웨어 분석"
+hate: "겨울"
 ---
 
 ## 소개 {#info}
 
-> “-”
+> “… 무슨 일인데?”
 
--
+네오베가 외곽에서 일하는 사설 탐정.
+본명보다는 **73**이라는 별칭으로 더 유명하다.
+
+전반적으로 말수가 적고 무심하다.
+탐정 일을 하다 보니 생활 습관이 망가져서 예민해진 부분이 있다.
+조수 없이 혼자 일하는 걸 선호하며, 그만큼 더 깐깐하게 확인하는 편이다.
+티가 잘 나지 않지만 생각보다 화를 못 참는 편이며, 대부분의 경우 담배를 피워 즉각적으로 해결한다.
 
 
 ## 주변 인물 {#relative}
 
 | 인물 | 관계 |
 |:---:|:---|
-| [![xxx 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>xxx](./xxx) | - |
+| [![베르너 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>베르너](./werner) | 이웃. 이따금씩 기계 부품 관련해서 도움을 받기도 한다. |
+| [![패트릭 아이콘](/universe/assets/img/icons/patrick_icon.png)<br>패트릭](./patrick) | 이웃. 말은 좋게 해주지만 사실 별 생각 없다. |
+| [![론리 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>론리](./ronly) | 귀찮은 꼬맹이. 안 받는 의뢰만 계속 들고 오는 거 알면서도 굳이 찾아와서 쓸데없는 얘기를 하고 간다. |
 
 
 ## 여담 {#trivia}
 
-- 111
-- 222
-- 333
+- 탐정 일은 3년 전부터 시작했다. 주변에서 들리는 소문에 의하면 그 전에는 네오베가 시내에서 일을 했을 것이라고 한다.
+- 정말 개인적인 기준 때문에 네오베가 프로젝트와 어떤 식으로든 엮인 의뢰는 받지 않는다.
+- 상당한 골초다. 본인 사무실에서는 실내 흡연도 아무렇지 않게 한다.
+- 추위를 꽤 많이 탄다. 평소에도 춥다는 이유로 코트를 두 겹이나 입고 다닌다.
