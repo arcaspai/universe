@@ -3,7 +3,7 @@
         <tr>
             <td>
                 <a href="/universe/characters/chihonoland/merry">
-                    <img src="/universe/assets/img/icons/xxx_icon.png" alt="메리 아이콘"><br>메리
+                    <img src="/universe/assets/img/icons/merry_icon.png" alt="메리 아이콘"><br>메리
                 </a>
             </td>
             <td>
