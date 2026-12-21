@@ -75,6 +75,7 @@ td {
 }
 
 .characters-list-frame {
+    overflow-x: clip;
     overflow-y: visible;
 }
 
