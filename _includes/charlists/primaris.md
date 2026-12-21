@@ -26,8 +26,8 @@
             </a>
         </div>
         <div>
-            <a href="/universe/characters/primaris/enki">
-                <img src="/universe/assets/img/icons/xxx_icon.png" alt="엔키 아이콘"><br>엔키
+            <a href="/universe/characters/primaris/en">
+                <img src="/universe/assets/img/icons/xxx_icon.png" alt="엔 아이콘"><br>엔
             </a>
         </div>
         <div>
