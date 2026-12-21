@@ -1,4 +1,4 @@
-<div class="characters-list-frame">
+<div class="characters-list-frame" style="border-color: {{ page.color | default: "#9088ff" }};">
     <div class="characters-list">
         <div>
             <a href="./marine">
