@@ -63,15 +63,21 @@ td {
 /* character.md */
 
 @media screen and (orientation: landscape) {
-    .characters-list {
+    .characters-list-frame {
         max-width: 100%;
     }
 }
 
 @media screen and (orientation: portrait) {
-    .characters-list {
+    .characters-list-frame {
         max-width: 280px;
     }
+}
+
+.characters-list {
+    display: inline-flex;
+    justify-content: space-around;
+    align-items: center;
 }
 
 .characters-list-frame {
