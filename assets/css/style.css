@@ -74,21 +74,20 @@ td {
     }
 }
 
+.characters-list-frame {
+    overflow-y: visible;
+}
+
 .characters-list {
     display: flex;
     justify-content: space-around;
     align-items: center;
-}
 
-.characters-list-frame {
-    overflow: auto;
-}
-
-.characters-list {
     text-align: center;
 }
 
 .characters-list div {
+    flex-shrink: 0;
     width: 120px;
 }
 
