@@ -3,7 +3,7 @@ layout: character
 title: 피아피
 charname: piapi
 world: 키호놀란드
-color: "#9088ff"
+color: "#FFCE8A"
 
 name-ko: "피아피"
 name-en: "Piapi"
@@ -11,7 +11,7 @@ affiliation: "-"
 residence: 에메랄드 마을 서쪽
 kind: 닭
 gender: 남
-age: 1
+age: 0
 like: 우유, 따듯한 곳
 hate: 몸이 젖는 것
 ---
