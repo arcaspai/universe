@@ -27,7 +27,7 @@ hate: "-"
 
 | 인물 | 관계 |
 |:---:|:---|
-| [![xxx 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>xxx](./xxx) | - |
+| [![nnn 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>nnn](./xxx) | - |
 
 
 ## 여담 {#trivia}

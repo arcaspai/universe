@@ -33,7 +33,7 @@ hate: "애 취급 받는 것"
 
 | 인물 | 관계 |
 |:---:|:---|
-| [![피아피 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>피아피](./piapi) | 반려동물. 동생처럼 생각하고 돌봐준다. |
+| [![피아피 아이콘](/universe/assets/img/icons/piapi_icon.png)<br>피아피](./piapi) | 반려동물. 동생처럼 생각하고 돌봐준다. |
 | [![나이트 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>나이트](./night) | 오빠. 어느 날 사라져서 매번 찾으려고 하지만 번번히 실패한다. |
 | [![레베카 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>레베카](./rebecca) | 소꿉친구. 어릴 적부터 친했다. |
 | [![아나스타샤 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>아나스타샤](./anastasia) | 친구. 다가가기 조금 어려웠지만 레베카 덕분에 친해졌다. |

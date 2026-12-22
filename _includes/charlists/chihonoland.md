@@ -7,7 +7,7 @@
         </div>
         <div>
             <a href="/universe/characters/chihonoland/piapi">
-                <img src="/universe/assets/img/icons/xxx_icon.png" alt="피아피 아이콘"><br>피아피
+                <img src="/universe/assets/img/icons/piapi_icon.png" alt="피아피 아이콘"><br>피아피
             </a>
         </div>
         <div>
