@@ -34,7 +34,7 @@ hate: "도둑질"
 | 인물 | 관계 |
 |:---:|:---|
 | [![패트릭 아이콘](/universe/assets/img/icons/patrick_icon.png)<br>패트릭](./patrick) | 오빠. 매일같이 사소한 일로 티격태격하지만 내심 걱정하고 있다. |
-| [![베르너 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>베르너](./werner) | 스승. 최근에는 대형 기계를 정비하는 방법을 배우고 있다. |
+| [![베르너 아이콘](/universe/assets/img/icons/werner_icon.png)<br>베르너](./werner) | 스승. 최근에는 대형 기계를 정비하는 방법을 배우고 있다. |
 
 
 ## 여담 {#trivia}

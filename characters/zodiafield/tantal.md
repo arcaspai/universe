@@ -33,7 +33,7 @@ hate: "겨울"
 
 | 인물 | 관계 |
 |:---:|:---|
-| [![베르너 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>베르너](./werner) | 이웃. 이따금씩 기계 부품 관련해서 도움을 받기도 한다. |
+| [![베르너 아이콘](/universe/assets/img/icons/werner_icon.png)<br>베르너](./werner) | 이웃. 이따금씩 기계 부품 관련해서 도움을 받기도 한다. |
 | [![패트릭 아이콘](/universe/assets/img/icons/patrick_icon.png)<br>패트릭](./patrick) | 이웃. 말은 좋게 해주지만 사실 별 생각 없다. |
 | [![론리 아이콘](/universe/assets/img/icons/xxx_icon.png)<br>론리](./ronly) | 귀찮은 꼬맹이. 안 받는 의뢰만 계속 들고 오는 거 알면서도 굳이 찾아와서 쓸데없는 얘기를 하고 간다. |
 
